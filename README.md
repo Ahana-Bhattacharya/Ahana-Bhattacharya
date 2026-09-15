@@ -88,39 +88,6 @@ It uses **Large Language Models (LLMs)** to perform intelligent source-code anal
 ⚙️ Software Engineering
 
 ---
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Ahana-Bhattacharya&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ahana-Bhattacharya&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
-
-</div>
-
----
-
-## 🔥 GitHub Streak
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=Ahana-Bhattacharya&theme=tokyonight&hide_border=true"/>
-
-</div>
-
----
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=Ahana-Bhattacharya&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6"/>
-
-</div>
-
----
-
 ## 💡 My Goal
 
 > **Keep learning. Keep building. Keep creating solutions that make a difference.**
