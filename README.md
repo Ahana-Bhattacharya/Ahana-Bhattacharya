@@ -14,7 +14,7 @@ Building • Learning • Creating
 
 ## 🌟 About Me
 
-🎓 3rd-year **Computer Science & Engineering (AI/ML)** student
+🎓 **Computer Science & Engineering (AI/ML)** student
 
 💻 Passionate about building **smart and meaningful digital solutions**
 
